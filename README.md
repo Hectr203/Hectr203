@@ -16,17 +16,17 @@ Aplicación web Full Stack de alto rendimiento diseñada para la transcripción 
 *   **UI/UX Premium:** Interfaz fluida en React con Tailwind CSS, motor de temas dinámico y modo oscuro OLED.
 *   **Stack:** `Node.js`, `Express`, `React`, `Tailwind CSS`, `FFmpeg`.
 
-### 🤖 [Skill Team - Sistema de Agencias de IA](https://github.com/Hectr203/skill-team)
+### 🤖 [Skill Team - Sistema de Agencias de IA](https://github.com/Hectr203/-skill-team)
 Un ecosistema y arquitectura centralizada para el desarrollo de software impulsado por Agentes de Inteligencia Artificial (IA).
 *   **Orquestación de Agentes:** Entornos de desarrollo aislados para proyectos Greenfield (desde cero) y Brownfield (mantenimiento), coordinando agentes especializados (Backend, Frontend, QA, DevOps).
 *   **Patrones Avanzados:** Implementación del patrón de "Dos Modelos" (auditoría costosa/ejecución eficiente) y testing automatizado mediante integraciones **MCP (Model Context Protocol)** con Playwright.
 
-### ☁️ [Climas API & Dashboard](https://github.com/Hectr203/repo-de-climas)
+### ☁️ [Climas Web](https://github.com/Hectr203/Climas_HM)
 Sistema integral para la gestión de proyectos de climatización, incluyendo control de cotizaciones, clientes, inventario y recursos humanos.
 *   **Backend Serverless:** API REST desarrollada con **Azure Functions (Node.js)** bajo el modelo de consumo, conectada a **Azure Cosmos DB**.
 *   **Frontend Moderno:** SPA desarrollada con **React 18** y **Vite**, utilizando **Redux Toolkit** para el estado global y **Tailwind CSS** para un diseño responsivo, además de visualización de datos.
 
-### ⚡ [Notificaciones en Tiempo Real (Centrifugo)](https://github.com/Hectr203/notificaciones-en-tiempo-real)
+### ⚡ [Notificaciones en Tiempo Real (Centrifugo)](https://github.com/Hectr203/notificaciones)
 Implementación de una capa de comunicación en tiempo real de alta concurrencia.
 *   **Integración:** Backend en **Node.js** que autentica y publica eventos seguros mediante **Centrifugo** hacia clientes Frontend conectados por WebSockets.
 
